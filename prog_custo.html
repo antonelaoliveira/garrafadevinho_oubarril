@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <script src="prog_custo.js"defer></script>
+    <title>Programa custo</title>
+</head>
+<body>
+    <h1>Cálculo de garrafa de vinho e barril </h1>
+
+    <label for="tipo">Escolha a opção de cálculo</label><br>
+    <select  id="tipo">
+        <option value="garrafa">Cálculo da garrafa</option>
+        <option value="barril">Cálculo do barril</option>
+    </select>
+    <br><br>
+
+    <label for="raio">Digite o valor do raio</label><br>
+    <input type="text"  id="raio"><br><br>
+
+    <label for="altura">Digite o valor da altura do cilindro</label><br>
+    <input type="text"  id="altura"><br><br>
+
+    <hr>
+    
+    <label for="alturaBarril">Digite o valor da altura do barril</label><br>
+    <input type="text"  id="alturaBarril"><br><br>
+
+    <label for="dMenor">Digite o valor do diâmetro menor</label><br>
+    <input type="text"  id="dMenor"><br><br>
+
+    <label for="dMaior">Digite o valor do diâmetro maior</label><br>
+    <input type="text"  id="dMaior"><br><br>
+
+    <button onclick="principal()">Calcular</button>
+    <div id="resposta"></div>
+    
+</body>
+</html>

@@ -1,0 +1,13 @@
+body{
+    background-color: rgb(97, 97, 196);
+    font-size: 1.25rem;
+    color: white;
+    text-align: center;
+}
+
+button, input, select{
+    color: white;
+    background-color: black;
+    border-radius: 8px;
+    font-size: 1.2rem;
+}
